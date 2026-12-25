@@ -11,6 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
+        android:contentDescription="@string/app_name"
         android:scaleType="centerInside"
         android:src="@drawable/img_wakamole_text" />
 
@@ -19,7 +20,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:gravity="bottom"
+        android:gravity="bottom|center_horizontal"
         android:text="@string/score_initial"
         android:textAlignment="center"
         android:textAppearance="@android:style/TextAppearance.Material.Headline"
