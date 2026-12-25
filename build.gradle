@@ -1,0 +1,12 @@
+// The Android Gradle Plugin is loaded from buildscript so the project can also
+// be built from a machine whose Gradle plugin cache already contains AGP 9.4.1.
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:9.4.1"
+    }
+}
+
